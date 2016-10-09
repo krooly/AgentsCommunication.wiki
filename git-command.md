@@ -10,5 +10,5 @@
 + `git status`
 + `git pull`
 + ...
-+ `git --help`
++ `git --help` or `git <command> --help`
 
